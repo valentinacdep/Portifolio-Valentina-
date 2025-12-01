@@ -14,11 +14,7 @@ async function loadRepos() {
             url: "https://github.com/valentinacdep/chat-best",
             langs: ["html", "css", "javascript"]
         },
-        {
-            name: "Trabalho Voluntário",
-            description: "Atuei como voluntária no cuidado e apoio a animais resgatados durante as enchentes de 2024 no Rio Grande do Sul, auxiliando em tarefas como alimentação e acolhimento. Contribuí para a organização dos abrigos temporários, ajudando no manejo dos animais e na triagem de necessidades prioritárias. Essa experiência reforçou minha responsabilidade, empatia, capacidade de trabalhar sob pressão e meu compromisso em seguir carreira na área veterinária.",
-        }
-
+    
     ];
 
     const iconMap = {
